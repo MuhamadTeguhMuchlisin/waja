@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(120deg, #41295a, #2f0743);
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    background: rgba(0,0,0,0.4);
+}
+
+.logo {
+    font-size: 26px;
+    color: #00ffd5;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #00ffd5;
+}
+
+.page {
+    display: none;
+    padding: 60px;
+    animation: fadeSlide 0.6s ease;
+}
+
+.page.active {
+    display: block;
+}
+
+@keyframes fadeSlide {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.list li {
+    margin: 10px 0;
+}
+
+video, audio {
+    width: 100%;
+    max-width: 400px;
+    margin-bottom: 20px;
+}
+
+.gallery img {
+    width: 150px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+@media only screen and (max-width: 600px) {
+  h1 {
+     font-size: 24px;
+  }
+  img {
+     width: 100%;
+     height: auto;
+  }
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #00ffd5;
+    color: black;
+    text-decoration: none;
+    border-radius: 20px;
+}
+
+.profile-container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.foto-bingkai {
+    width: 200px;
+    height: 200px;
+    padding: 8px;
+    border-radius: 50%;
+    background: linear-gradient(45deg, #00ffd5, #008cff);
+    animation: glow 3s infinite alternate;
+}
+
+.foto-bingkai img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    background: #000;
+}
+
+.profile-text p {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+@keyframes glow {
+    from {
+        box-shadow: 0 0 10px #00ffd5;
+    }
+    to {
+        box-shadow: 0 0 25px #008cff;
+    }
+}
+
+.karya-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.karya-item {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+    border-left: 4px solid #00ffd5;
+    background: rgba(255,255,255,0.05);
+    transition: 0.4s;
+}
+
+.karya-item:hover {
+    transform: translateX(10px);
+    background: oklab(40.098% -0.06334 0.00025 / 0.08);
+}
+
+.karya-item img {
+    width: 180px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.karya-text h3 {
+    color: #00ffd5;
+    margin-bottom: 8px;
+}
+
+.karya-text p {
+    line-height: 1.6;
+}
+
+.footer {
+    background: #2a2a40;
+    color: white;
+}

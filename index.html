@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Teguh</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h1 class="logo">Mz Teguh.</h1>
+    <ul>
+        <li><a href="#" onclick="showPage('home')">Home</a></li>
+        <li><a href="#" onclick="showPage('profile')">Profile</a></li>
+        <li><a href="#" onclick="showPage('karya')">Karya & Project</a></li>
+        <li><a href="#" onclick="showPage('media')">Media</a></li>
+    </ul>
+</nav>
+
+<section id="home" class="page active">
+    <h2>Selamat Datang</h2>
+    <p>Saya <b>Muhamad Teguh Muchlisin</b>, seorang mahasiswa universitas pamulang yang sedang belajar membuat website.</p>
+</section>
+
+<section id="profile" class="page">
+    <h2>Profile Saya</h2>
+
+    <div class="profile-container">
+        <div class="foto-bingkai">
+            <img src="teguh.jpeg" alt="Foto Profil">
+        </div>
+
+        <div class="profile-text">
+            <p><b>Nama:</b> Muhamad Teguh Muchlisin</p>
+            <p><b>Nim:</b> 251011700358</p>
+            <p><b>Tanggal lahir:</b> 28 Juli 2007</p>
+            <p><b>Kota:</b> Pemalang</p>
+            <p><b>Hobi:</b> Tidur</p>
+            <p><b>Email:</b> muhhamadteguhmuchlisin@gmailcom.</p>
+        </div>
+    </div>
+</section>
+
+<section id="karya" class="page">
+    <h2>Karya & Project</h2>
+
+    <div class="karya-container">
+
+        <div class="karya-item">
+            <img src="ss.png" alt="Project 1">
+            <div class="karya-text">
+                <h3>Website Hitung Total Belanja</h3>
+                <p>Sebuah halaman web sederhana yang berfungsi untuk menghitung total belanja.</p>
+            </div>
+        </div>
+
+        <div class="karya-item">
+            <img src="ss1.png" alt="Project 2">
+            <div class="karya-text">
+                <h3>E-Commerce Jam Tangan</h3>
+                <p>Website e-commerce sederhana untuk penjualan jam tangan dengan fitur keranjang belanja.</p>
+            </div>
+        </div>
+
+        <div class="karya-item">
+            <img src="ss2.png" alt="Project 3">
+            <div class="karya-text">
+                <h3>ERD Jam Tangan</h3>
+                <p>Ini adalah gambar erd jam tangan.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="media" class="page">
+    <h2>Media Saya</h2>
+
+    <h3>Video</h3>
+    <video controls>
+        <source src="video.mp4" type="video/mp4">
+    </video>
+
+    <h3>Audio</h3>
+    <audio controls>
+        <source src="audio.mpeg" type="audio/mpeg">
+    </audio>
+
+    <h3>Gambar</h3>
+    <div class="gallery">
+        <img src="teguh1.jpeg">
+        <img src="teguh2.jpeg">
+        <img src="teguh3.jpeg">
+        <img src="teguh4.jpeg">
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2025 Teguh Portfolio</p>
+</footer>
+
+<script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
